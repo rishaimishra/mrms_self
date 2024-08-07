@@ -38,7 +38,7 @@
             </div>
             <div class="col-sm-12">
                 <label for="">Story</label>
-                <p>{{ $hd->story }}</p>
+                <p>{!! $hd->story !!}</p>
             </div>
             {{--  <div class="col-sm-4">
                 <label for="">User</label>
