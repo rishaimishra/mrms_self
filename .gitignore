@@ -1,4 +1,5 @@
 vendor
 storage
 public
-.env
+config.bat
+node_modules
